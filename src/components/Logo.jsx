@@ -1,0 +1,1 @@
+import React from'react';import{House}from'lucide-react';export default function Logo(){return <span className="brand"><span className="brand-mark"><House size={22} strokeWidth={2.8}/></span><b>Khidma</b></span>}

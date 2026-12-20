@@ -1,0 +1,1 @@
+import React,{createContext,useContext,useMemo,useState}from'react';const C=createContext(null);export function BookingProvider({children}){const[booking,setBooking]=useState({});const value=useMemo(()=>({booking,setBooking}),[booking]);return <C.Provider value={value}>{children}</C.Provider>}export const useBooking=()=>useContext(C);
